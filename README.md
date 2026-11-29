@@ -24,11 +24,15 @@ This project develops an **ultra-low-cost (~£37.50) autonomous 2WD recon platfo
 ## Target Bill of Materials (BOM) & Budget
 * Arduino Uno R3 Kit (~£23)
 * ESP32 (FREE - utilised AliExpress deal) 
+* ESP32 Expansion Board (FEMALE HEADERS + SCREW TERMINALS) - (FREE - AliExpress)
+
 * Wires (U-Shaped + M-F Pack) - (£2.35)
 
+* 4x AA Enclosed Battery Holder with switch (£1.95)
 * HC-SR04 Sonar + SG90 Servo (£2.78)
 * 2x HC-020K Speed Sensors / Encoders (£2.07)
 * TB6612FNG Motor Driver (£1.88)
+* 2x Pre-soldered TT Motors (£1.11)
   
 * Starter 2WD Commercial Chassis  -- testing hardware and identifying flaws when using pre-made templates (£3.98)
 
@@ -37,7 +41,7 @@ This project develops an **ultra-low-cost (~£37.50) autonomous 2WD recon platfo
 * **Target Budget: ~£50.00**
 * **Equivalent 2D LiDAR Platform (Estimated):** **~£160.00 – £200.00**
 
-* **TRUE COST: £36.06** 
+* **TRUE COST: £39.12** 
 
 ---
 
@@ -83,4 +87,8 @@ FIX: Purchase an enclosed battery holder to allow more space on top, purchase pr
 
 * **[15/11/26]:** Formed the servo and sensor turret, and created a radar simulation to test hardware using open-source code found on youtube. (SEE ASSETS FOR PROOF)
 
-* **[16/11/26]:** Finally initialised ROS2 workspace into phase2_webots and created other necessary files. Fixed .gitignore and organised README 
+* **[16/11/26]:** Finally initialised ROS2 workspace into phase2_webots and created other necessary files. Fixed .gitignore and organised README
+
+* **[27/11/26]:** Tinkered with the UNO R3, created some circuits to fully understand circuitry and how electricity flows
+
+* **[29/11/26]:** ESP32 Expansion board, enclosed battery box, DC Motors arrived. (FINAL PARTS)
