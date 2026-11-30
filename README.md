@@ -57,7 +57,7 @@ This project explores this UGV by utilizing low-cost (£37.50) acoustic sonar on
 
 ---
 
-## Log / Progress
+## LOG
 * **[11/09/26]:** Created repo structure, familiarised myself with Github workflow, and set up development environment. I found it really cool how you can commit straight from VS Code into Github and it saves a lot of time!
 
 * **[12/09/26]:** Created notes.md for raw notes and progression, also started pygame in main_manual.py. Looked briefly over the basic kinematics and math of how the robot works
@@ -92,4 +92,6 @@ FIX: Purchase an enclosed battery holder to allow more space on top, purchase pr
 
 * **[27/11/26]:** Tinkered with the UNO R3, created some circuits to fully understand circuitry and how electricity flows
 
-* **[29/11/26]:** ESP32 Expansion board, enclosed battery box, DC Motors arrived. (FINAL PARTS)
+* **[29/11/26]:** ESP32 Expansion board, enclosed battery box, DC Motors arrived. (FINAL PARTS). Created worlds objects such as arena, obstacle and robot
+
+*  **[30/11/26]:** Created ipad drawings for how ROS2 architecture works, started work on reactive_navigator.py to start the brain working. So far working on logic similar to that of phase1_automatic - simple obstacle avoidance.  
