@@ -80,7 +80,7 @@ Also did more research on how Arkwright Assessors look at projects and how they 
 
 * **[07/11/26]:** Revised Phase 1 by adding fuzziness to the GUI, fixed sensor noise. Bought the rest of the components for the robot and finished BOM. Downloaded Linux and I might start on the webots + ROS2 downloads. If not, I'll start the schematics on KiCAD and start validating circuitry. Might have to watch some videos on circuits and robots first though. 
 
-* **[8/11/26]:** Downloaded Linux Ubuntu, Webots and ROS2, but haven't linked it to github / repo yet. Very difficult.
+* **[8/11/26]:** Downloaded Linux Ubuntu, Webots and ROS2, but haven't linked it to github / repo yet. Very difficult as I drowned in linux commands but eventually got the hang of the ones you always meed.
 
 * **[14/11/26]:** Main robot kit arrived including chassis, sensor + servo, encoder modules, wires etc. Assembled first part of chassis and found several flaws i.e battery holder doesn't fit properly and motor wires too hard to attatch. \
 \
@@ -99,4 +99,4 @@ FIX: Purchase an enclosed battery holder to allow more space on top, purchase pr
 
 * **[30/11/26]:** Researched and spent time understanding ROS2 Architecture, created a 'cheat sheet' to show the main principles (SEE ASSETS)
 
-* **[7/12/26]:** Had to rearrange DC Motors since there was a problem - took very long and was very hard - to ensure the pre-soldered were double shafted. (SEE ASSETS) 
+* **[7/12/26]:** FIX: Had to rearrange DC Motors since there was a problem - took very long and was very hard - to ensure the pre-soldered were double shafted. (SEE ASSETS) 
