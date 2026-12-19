@@ -1,0 +1,158 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/floors/protos/RectangleArena.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation -0.42835600772073584 -0.030938212527504474 0.9030802609154714 3.271865517442903
+  position 5.839150500115421 0.9262942784272058 7.135381457609802
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 4 4
+  wallHeight 0.4
+}
+
+Solid {
+  translation 0.8 0.5 0.15
+  name "obstacle_1"
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.2 0.2
+        roughness 0.6
+        metalness 0
+      }
+      geometry Box {
+        size 0.4 0.4 0.3
+      }
+    }
+  ]
+  boundingObject Box {
+    size 0.4 0.4 0.3
+  }
+}
+
+Robot {
+  translation 0 0 0
+  name "ugv_recon"
+  controller "<extern>"
+  children [
+    Transform {
+      translation 0 0 0.075
+      children [
+        Shape {
+          appearance PBRAppearance {
+	    baseColor 0.2 0.4 0.8
+	    roughness 0.5
+	    metalness 0
+	   }
+	   geometry Box {
+	     size 0.20 0.14 0.05
+	   }
+	  }
+	 ]
+	}
+HingeJoint {
+      jointParameters HingeJointParameters {
+        anchor -0.04 0.085 0.035
+        axis 0 1 0
+      }
+      device [
+        RotationalMotor {
+          name "left_wheel_motor"
+        }
+        PositionSensor {
+          name "left_wheel_sensor"
+        }
+      ]
+      endPoint Solid {
+        translation -0.04 0.085 0.035
+        name "left_wheel"
+        children [
+          Shape {
+            appearance PBRAppearance {
+              baseColor 0.15 0.15 0.15
+              roughness 0.8
+              metalness 0
+            }
+            geometry Cylinder {
+              radius 0.035
+              height 0.025
+              rotation 1 0 0 1.5708
+            }
+          }
+        ]
+        boundingObject Cylinder {
+          radius 0.035
+          height 0.025
+          rotation 1 0 0 1.5708
+        }
+        physics Physics {
+          density -1
+          mass 0.1
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        anchor -0.04 -0.085 0.035
+        axis 0 1 0
+      }
+      device [
+        RotationalMotor {
+          name "right_wheel_motor"
+        }
+        PositionSensor {
+          name "right_wheel_sensor"
+        }
+      ]
+      endPoint Solid {
+        translation -0.04 -0.085 0.035
+        name "right_wheel"
+        children [
+          Shape {
+            appearance PBRAppearance {
+              baseColor 0.15 0.15 0.15
+              roughness 0.8
+              metalness 0
+            }
+            geometry Cylinder {
+              radius 0.035
+              height 0.025
+              rotation 1 0 0 1.5708
+            }
+          }
+        ]
+        boundingObject Cylinder {
+          radius 0.035
+          height 0.025
+          rotation 1 0 0 1.5708
+        }
+        physics Physics {
+          density -1
+          mass 0.1
+        }
+      }
+    }
+  ]
+  boundingObject Transform {
+    translation 0 0 0.075
+    children [
+      Box {
+        size 0.20 0.14 0.05
+      }
+    ]
+  }
+  physics Physics {
+    density -1
+    mass 0.8
+  }
+}
