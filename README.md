@@ -92,4 +92,8 @@ FIX: Purchase an enclosed battery holder to allow more space on top, purchase pr
 
 * **[27/11/26]:** Tinkered with the UNO R3, created some circuits to fully understand circuitry and how electricity flows
 
-* **[29/11/26]:** ESP32 Expansion board, enclosed battery box, DC Motors arrived. (FINAL PARTS)
+* **[29/11/26]:** ESP32 Expansion board, enclosed battery box, DC Motors arrived. (FINAL PARTS) Also created esp32 project to explore SoftAP capabilities, for future manual override using my phone as remote control (SEE ASSETS)
+
+* **[30/11/26]:** Researched and spent time understanding ROS2 Architecture, created a 'cheat sheet' to show the main principles (SEE ASSETS)
+
+* **[7/12/26]:** Had to rearrange DC Motors since there was a problem - took very long and was very hard - to ensure the pre-soldered were double shafted. (SEE ASSETS) 
