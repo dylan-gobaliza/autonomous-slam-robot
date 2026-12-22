@@ -15,7 +15,7 @@ During complex indoor structure fires (such as Grenfell Tower, 2017) and urban d
 This project explores this UGV by utilizing low-cost acoustic sonar on an expendable £37.50 platform to map compromised positions where optical vision fails.
 
 ### The Solution: Expendable Sonar UGV
-This project explores this UGV by utilizing low-cost (£37.50) acoustic sonar on an autonomous 2WD chassis to map compromised positions where optical vision fails:
+This project explores this UGV by utilizing low-cost (£39.12) acoustic sonar on an autonomous 2WD chassis to map compromised positions where optical vision fails:
 
 * **Low Risk / High Reward:** At under £50, if the robot gets damaged or lost in a high-risk area, it’s not a major financial loss compared to a £10k military UGV and it is easily replaceable.
 * **Environmental Resilience:** Acoustic ultrasonic pulses penetrate heavy smoke and dark environments that obscure visual LiDAR and camera sensors.
@@ -99,4 +99,8 @@ FIX: Purchase an enclosed battery holder to allow more space on top, purchase pr
 
 * **[30/11/26]:** Researched and spent time understanding ROS2 Architecture, created a 'cheat sheet' to show the main principles (SEE ASSETS)
 
-* **[7/12/26]:** FIX: Had to rearrange DC Motors since there was a problem - took very long and was very hard - to ensure the pre-soldered were double shafted. (SEE ASSETS) 
+* **[7/12/26]:** FIX: Had to rearrange DC Motors since there was a problem - took very long and was very hard - to ensure the pre-soldered were double shafted. (SEE ASSETS)
+
+* **[21/12/26]:** Migrated from powershell / terminal -> vscode for efficiency and readable GUI. Also fixed workflow through symlink  
+
+* **[22/12/26]:** Fixed reactive_navigator and managed to have whole ROS2 architecture working. Very difficult 
