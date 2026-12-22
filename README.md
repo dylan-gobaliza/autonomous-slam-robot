@@ -1,9 +1,9 @@
 # PROJECT: AEGIS
 
 ### Overview: 
-Building an autonomous 2WD SLAM robot for exploration of engineering sectors; Arkwright Scholarship; Big Bang Competition  
+Building an autonomous 2WD SLAM robot for personal exploration of engineering sectors; Arkwright Scholarship; Big Bang Competition  
 
-A.E.G.I.S - **A**utonomous **E**xploration for **G**round **I**ntelligence and **S**afety - Named after the great shield from Greek Mythology owned by Zeus and is the ultimate symbol of protection.
+**A.E.G.I.S** - **A**utonomous **E**xploration for **G**round **I**ntelligence and **S**afety - Named after the great shield from Greek Mythology owned by Zeus and is the ultimate symbol of protection.
 
 ---
 
