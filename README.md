@@ -13,7 +13,7 @@ In urban defence, search-and-rescue and disaster response situations, entering u
 ### Case Studies: Grenfell Tower & Fukushima Nuclear Accident
 During complex indoor structure fires (such as Grenfell Tower, 2017) and urban disasters (Fukushima Nuclear Accident, 2011) search-and-rescue teams risk more humans by sending their own in. Depending on the gravity of the situation - or once people have been evacuated - the UGV can be deployed to further investigate the state of the accidents.
 
-This project explores this UGV by utilizing low-cost acoustic sonar on an expendable £37.50 platform to map compromised positions where optical vision fails.
+This project explores this UGV by utilizing low-cost acoustic sonar on an expendable £39.12 platform to map compromised positions where optical vision fails.
 
 ### The Solution: Expendable Sonar UGV
 This project explores this UGV by utilizing low-cost (£39.12) acoustic sonar on an autonomous 2WD chassis to map compromised positions where optical vision fails:
@@ -54,16 +54,17 @@ This project explores this UGV by utilizing low-cost (£39.12) acoustic sonar on
 * **[x] Term 2 (Y10): Phase 2 — 3D Physics & Circuit Simulation (Webots + ROS2, Circuit Schematics and Validation - Wokwi, KiCAD)**
   * Simulate the robot within Webots and ROS2 accounting for sensor noise, physics, etc. Use Wokwi to virtually validate circuit. Use a circuit schematic builder e.g KiCAD to remove all guesswork in phase 3.
 * **[ ] Term 3/4 (Y10/Y11): Phase 3 — Hardware Fabrication & Wireless SLAM**
-  * Assembly of robot on pre-made chassis
+  * Assembly of robot on pre-made chassis and implementation of software
 
 ---
+<details>
+<summary>LOG</summary>
 
-## LOG
 * **[11/09/26]:** Created repo structure, familiarised myself with Github workflow, and set up development environment. I found it really cool how you can commit straight from VS Code into Github and it saves a lot of time!
 
 * **[12/09/26]:** Created notes.md for raw notes and progression, also started pygame in main_manual.py. Looked briefly over the basic kinematics and math of how the robot works
 
-* **[13/09/26]:** Worked mainly on my iPad, I couldnt understand the math for how to simulate raycasting in python so i worked backwards and managed to prove it! I learnt the formula for the total ray angle and the trig behind raycasting. Honestly it's extremely simple maths it's just the actual concept of what's happening took like 2-3 hours! Also found out apparently this is A-level maths and Year 1 university level so props to me
+* **[13/09/26]:** Worked mainly on my iPad, I couldnt understand the math for how to simulate raycasting in python so i worked backwards and managed to prove it! I learnt the formula for the total ray angle and the trig behind raycasting. Honestly it's extremely simple maths it's just the actual concept of what's happening took like 2-3 hours! Also found out apparently this is A-level maths and Uni-level concepts.
 
 * **[27/09/26]:** Had 15 minutes to work on main_manual.py, created and understood math for how to calculate the sonar beams' start angle and the angle distance between the 15 rays.
 
@@ -104,4 +105,6 @@ FIX: Purchase an enclosed battery holder to allow more space on top, purchase pr
 
 * **[21/12/26]:** Migrated from powershell / terminal -> vscode for efficiency and readable GUI. Also fixed workflow through symlink  
 
-* **[22/12/26]:** Fixed reactive_navigator and managed to have whole ROS2 architecture working. Very difficult 
+* **[22/12/26]:** Fixed reactive_navigator and managed to have whole ROS2 architecture working. Very difficult
+
+</details>
