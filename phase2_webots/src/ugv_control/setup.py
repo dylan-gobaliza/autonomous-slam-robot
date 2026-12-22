@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'reactive_navigator = ugv_control.reactive_navigator:main',
         ],
     },
 )

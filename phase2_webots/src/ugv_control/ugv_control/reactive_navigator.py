@@ -14,23 +14,26 @@ class ReactiveNavigator(Node):
 		self.create_timer(0.1, self.control_loop)
 
 		self.front_dist = None
+		self.step = 0
 
 	def sonar_callback(self, msg: Range):
 		self.front_dist = msg.range
 
 	def control_loop(self):
 		if self.front_dist is None:
-			self.send_drive(0.0, 0.0)
-			self.send_turret(0.0)
 			return
 
-		if self.front_dist >= 20:
-			linear.x += 0.25
+		cmd = Twist()
+		turret = Float64()
+		turret.data = 0.0
 
-		elif self.front_dist < 0.2:
-			linear.x = 0.0
-			return
+		if self.front_dist >= 0.2:
+			cmd.linear.x += 0.25
+		else:
+			cmd.linear.x = 0.0
 
+		self.cmd_vel_pub.publish(cmd)
+		self.turret_pub.publish(turret)
 		self.step += 1
 
 def main(args=None):
@@ -42,7 +45,8 @@ def main(args=None):
 		pass
 	finally:
 		node.destroy_node()
-		rclpy.shutdown()
+		if rclpy.ok():
+			rclpy.shutdown()
 
 
 if __name__ == '__main__':
