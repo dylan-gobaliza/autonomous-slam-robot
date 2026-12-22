@@ -1,8 +1,9 @@
-# Budget Sonar-Based SLAM Robot
+# PROJECT: AEGIS
 
-Building an autonomous 2WD indoor mapping robot for the **Arkwright Engineering Scholarship**. 
+### Overview: 
+Building an autonomous 2WD SLAM robot for exploration of engineering sectors; Arkwright Scholarship; Big Bang Competition  
 
-Instead of using expensive LiDAR or mounting multiple static sensors, I'm using a **HC-SR04 ultrasonic sonar sensor** mounted on an **SG90 servo motor** to act as the main component to perform 180-degree sweeps .
+A.E.G.I.S - **A**utonomous **E**xploration for **G**round **I**ntelligence and **S**afety - Named after the great shield from Greek Mythology owned by Zeus and is the ultimate symbol of protection.
 
 ---
 
