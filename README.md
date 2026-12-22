@@ -1,4 +1,4 @@
-# PROJECT: AEGIS
+# <u>PROJECT: AEGIS</u>
 
 ### Overview: 
 Building an autonomous 2WD SLAM robot for personal exploration of engineering sectors; Arkwright Scholarship; Big Bang Competition  
@@ -7,15 +7,15 @@ Building an autonomous 2WD SLAM robot for personal exploration of engineering se
 
 ---
 
-### The Problem: Risky Indoor / Outdoor Reconnaissance
+### <u>The Problem: Risky Indoor / Outdoor Reconnaissance</u>
 In urban defence, search-and-rescue and disaster response situations, entering unknown or heavily damaged buildings carries an extreme human risk. While military-grade UGVs exist, their high cost (£10,000–£50,000+) makes them too expensive to risk in high-attrition scenarios. Furthermore, heavy smoke or dust can render optical cameras and LiDAR units redundant due to light scattering.
 
-### Case Studies: Grenfell Tower & Fukushima Nuclear Accident
+### <u>Case Studies: Grenfell Tower & Fukushima Nuclear Accident</u>
 During complex indoor structure fires (such as Grenfell Tower, 2017) and urban disasters (Fukushima Nuclear Accident, 2011) search-and-rescue teams risk more humans by sending their own in. Depending on the gravity of the situation - or once people have been evacuated - the UGV can be deployed to further investigate the state of the accidents.
 
 This project explores this UGV by utilizing low-cost acoustic sonar on an expendable £39.12 platform to map compromised positions where optical vision fails.
 
-### The Solution: Expendable Sonar UGV
+### <u>The Solution: Expendable Sonar UGV</u>
 This project explores this UGV by utilizing low-cost (£39.12) acoustic sonar on an autonomous 2WD chassis to map compromised positions where optical vision fails:
 
 * **Low Risk / High Reward:** At under £50, if the robot gets damaged or lost in a high-risk area, it’s not a major financial loss compared to a £10k military UGV and it is easily replaceable.
@@ -23,7 +23,7 @@ This project explores this UGV by utilizing low-cost (£39.12) acoustic sonar on
 
 ---
 
-## Target Bill of Materials (BOM) & Budget
+## <u>Target Bill of Materials (BOM) & Budget</u>
 * Arduino Uno R3 Kit (~£23)
 * ESP32 (FREE - utilised AliExpress deal) 
 * ESP32 Expansion Board (FEMALE HEADERS + SCREW TERMINALS) - (FREE - AliExpress)
@@ -47,7 +47,7 @@ This project explores this UGV by utilizing low-cost (£39.12) acoustic sonar on
 
 ---
 
-## 4-Term Roadmap Schedule
+## <u>4-Term Roadmap Schedule</u>
 
 * **[x] Term 1 (Y10): Phase 1 — Pygame Simulation Sandbox (Pure Math & 2D Kinematics)**
   * Build 2D software environment to develop understanding of robot kinematics and sonar raycasting math. Also develop simple logic for automation. 
@@ -57,8 +57,11 @@ This project explores this UGV by utilizing low-cost (£39.12) acoustic sonar on
   * Assembly of robot on pre-made chassis and implementation of software
 
 ---
+
+## <u>Key Milestones</u>
+
 <details>
-<summary>LOG</summary>
+<summary>PRESS TO SEE FULL LOG</summary>
 
 * **[11/09/26]:** Created repo structure, familiarised myself with Github workflow, and set up development environment. I found it really cool how you can commit straight from VS Code into Github and it saves a lot of time!
 
