@@ -24,19 +24,19 @@ This project explores this UGV by utilizing low-cost (£39.12) acoustic sonar on
 ---
 
 ## <u>Target Bill of Materials (BOM) & Budget</u>
-* Arduino Uno R3 Kit (~£23)
-* ESP32 (FREE - utilised AliExpress deal) 
-* ESP32 Expansion Board (FEMALE HEADERS + SCREW TERMINALS) - (FREE - AliExpress)
+* Arduino Uno R3 Kit **(~£23)**
+* ESP32 **(FREE - utilised AliExpress deal)**
+* ESP32 Expansion Board (FEMALE HEADERS + SCREW TERMINALS) - **(FREE - AliExpress)**
 
-* Wires (U-Shaped + M-F Pack) - (£2.35)
+* Wires (U-Shaped + M-F Pack) - **(£2.35)**
 
-* 4x AA Enclosed Battery Holder with switch (£1.95)
-* HC-SR04 Sonar + SG90 Servo (£2.78)
-* 2x HC-020K Speed Sensors / Encoders (£2.07)
-* TB6612FNG Motor Driver (£1.88)
-* 2x Pre-soldered TT Motors (£1.11)
+* 4x AA Enclosed Battery Holder with switch **(£1.95)**
+* HC-SR04 Sonar + SG90 Servo **(£2.78)**
+* 2x HC-020K Speed Sensors / Encoders **(£2.07)**
+* TB6612FNG Motor Driver **(£1.88)**
+* 2x Pre-soldered TT Motors **(£1.11)**
   
-* Starter 2WD Commercial Chassis  -- testing hardware and identifying flaws when using pre-made templates (£3.98)
+* Starter 2WD Commercial Chassis  -- testing hardware and identifying flaws when using pre-made templates **(£3.98)**
 
 ---
 

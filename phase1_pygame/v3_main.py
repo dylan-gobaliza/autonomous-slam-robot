@@ -138,6 +138,25 @@ while True:
     # ============================================================
     # HUD / OVERLAYS & DIVIDER
     # ============================================================
+    # Manual override bar
+    def draw_manual_override_banner(screen, font, active, screen_width):
+        if not active:
+            return
+
+        text = "[MANUAL OVERRIDE]"
+        label = font.render(text, True, (255, 240, 180))
+        pad_x, pad_y = 14, 6
+        box_w = label.get_width() + pad_x * 2
+        box_h = label.get_height() + pad_y * 2
+        box_x = (screen_width - box_w) // 2
+        box_y = 12
+
+        banner = pygame.Surface((box_w, box_h), pygame.SRCALPHA)
+        banner.fill((20, 20, 25, 210))
+        screen.blit(banner, (box_x, box_y))
+        pygame.draw.rect(screen, (255, 190, 40), (box_x, box_y, box_w, box_h), width=2, border_radius=4)
+        screen.blit(label, (box_x + pad_x, box_y + pad_y))
+    
     # Vertical Dividing Line
     pygame.draw.line(screen, (100, 100, 100), (VIEW_WIDTH, 0), (VIEW_WIDTH, SCREEN_HEIGHT), 3)
 
